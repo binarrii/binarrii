@@ -9,7 +9,7 @@ if (!grsDirArg) {
 }
 
 const grsDir = path.resolve(grsDirArg);
-const username = process.env.USERNAME || "binarrii";
+const username = process.env.GITHUB_USERNAME || "binarrii";
 const outDir = path.resolve(process.env.OUT_DIR || "profile");
 const theme = process.env.THEME || undefined;
 const token = process.env.GH_STATS_TOKEN || process.env.PAT_1 || process.env.GITHUB_TOKEN || "";

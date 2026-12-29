@@ -27,7 +27,7 @@ jobs:
 
       - name: Generate SVG cards
         env:
-          USERNAME: ${{ github.repository_owner }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
           GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OUT_DIR: profile
